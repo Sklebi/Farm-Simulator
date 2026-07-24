@@ -1,5 +1,7 @@
 (If you have an issue running the game with windows defender pop-up, click more info and then run anyway!)
 
+NECESSARY: PYTHON LATEST VERSION 
+
 Welcome to Farm Simulator!
 
 Your goal is to become the greatest farmer EVER!
